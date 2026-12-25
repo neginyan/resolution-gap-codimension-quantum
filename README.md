@@ -1,11 +1,12 @@
 # How closely can the entropy of a quantum state follow the stretching of the flow?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25628784.svg)](https://doi.org/10.5281/zenodo.25628784)
 [![verify](https://github.com/neginyan/resolution-gap-codimension-quantum/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/resolution-gap-codimension-quantum/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Certificates and numerical checks for the paper
 
-> Taishi Namba, *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate* (2026). Preprint.
+> Taishi Namba, *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate* (2026), doi:[`10.5281/zenodo.25628784`](https://doi.org/10.5281/zenodo.25628784).
 
 **The result.** Look at a quantum state through its Husimi function, the finest isotropic Gaussian blur of phase space that is a probability density for every state. Per unit of Fisher information, at small resolution σ its entropy (the Wehrl entropy) can neither grow nor fall as fast as the classical flow stretches phase space. For every state with a bounded position variance the smallest shortfall, divided by the resolution σ, has an order that is decided by one number: the codimension *k* of the set on which the strain rate is maximal.
 

@@ -3,6 +3,7 @@ message: "If you use this code, please cite the paper and this repository."
 title: "resolution-gap-codimension-quantum: certificates and numerical checks for 'The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate'"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25628368
 license: MIT
 repository-code: "https://github.com/neginyan/resolution-gap-codimension-quantum"
 authors:
@@ -26,6 +27,7 @@ preferred-citation:
       given-names: "Taishi"
       orcid: "https://orcid.org/0009-0002-7098-970X"
   year: 2026
+  doi: 10.5281/zenodo.25628784
   publisher:
     name: "Zenodo"
   notes: "Preprint"
