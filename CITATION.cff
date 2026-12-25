@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "resolution-gap-codimension-quantum: certificates and numerical checks for 'The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate'"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/neginyan/resolution-gap-codimension-quantum"
+authors:
+  - family-names: "Namba"
+    given-names: "Taishi"
+    orcid: "https://orcid.org/0009-0002-7098-970X"
+    affiliation: "Independent Researcher, Atsugi, Kanagawa, Japan"
+keywords:
+  - coarse-graining
+  - Wehrl entropy
+  - Husimi function
+  - Fisher information
+  - Hamiltonian flow
+  - strain rate
+  - interval arithmetic
+preferred-citation:
+  type: article
+  title: "The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate"
+  authors:
+    - family-names: "Namba"
+      given-names: "Taishi"
+      orcid: "https://orcid.org/0009-0002-7098-970X"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  notes: "Preprint"

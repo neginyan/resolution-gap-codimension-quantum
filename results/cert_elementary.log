@@ -1,0 +1,21 @@
+[ok] Sec. B.4: c_o <= 5
+[ok] power check: c_o <= 4.9 is rejected
+[ok] Sec. B.4: c_s <= 3
+[ok] power check: c_s <= 2.95 is rejected
+[ok] Corollary D2: term 0.062504 <= 0.0626
+[ok] Corollary D2: term 0.000807 <= 0.00081
+[ok] Corollary D2: term 0.009211 <= 0.0093
+[ok] Corollary D2: term 0.019600 <= 0.0196
+[ok] Corollary D2: hat B/B >= 0.888782 >= 0.888
+[ok] power check: hat B/B >= 0.89 is rejected
+[ok] Sec. D.7: 0.325449 >= 0.325
+[ok] Lemma E3: terms at n = 15: 0.10328 <= 0.104, 0.00069 <= 0.001, third term <= 1; sum <= 1.105
+[ok] power check: first term <= 0.103 is rejected
+[ok] Proposition E7: 100 (sqrt2/3 + sqrt(5.04)/6) = 84.5570 <= 85
+[ok] power check: <= 84 is rejected
+[ok] Proposition F5: error terms: 39.5853 <= 41 and 4.1384 <= 4.2
+[ok] Proposition F5: 2 + 4 * 4.2 = 18.8 <= 19 and 4 * 41 = 164
+[ok] power check: error terms <= 39 is rejected
+[ok] Eq. (envelope): kappa_4 <= 0.7213744 < 0.7214
+[ok] power check: kappa_4 <= 0.7213 is rejected
+CERTIFICATE elementary constants PASS

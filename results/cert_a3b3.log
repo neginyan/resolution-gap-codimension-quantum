@@ -1,0 +1,5 @@
+a3 <= 0.11688123  (leading coefficient 7/60 = 0.11666667)  claim <= 0.11689: ok
+b3 <= 0.05007746  (leading coefficient 1/20 = 0.05000000)  claim <= 0.05008: ok
+power check: a3 <= 0.1166 is rejected (must be rejected)
+power check: b3 <= 0.04999 is rejected (must be rejected)
+ALL OK

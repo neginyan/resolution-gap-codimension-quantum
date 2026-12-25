@@ -1,0 +1,18 @@
+n_cases 675
+max_rel_err_Jprime 2.294960972216941e-06
+max_rel_err_Jpp 2.110767468030445e-06
+max_rel_err_Jpp_two_forms 9.534035367550405e-15
+max_P1_P6_relative 1.5284160262000308e-15
+max_slice1_identity_err 8.550807146443313e-16
+max_slice1_ratio(<=1) 0.9750115612200686
+max_tJ/q(<=1) 0.9999999998776492
+min_R(>=1) 2.184535145184198
+max_chord_ratio(<=1) {'0.1': 0.5517857772653614, '0.5': 0.7995871897147414, '0.9': 0.9491221709422787}
+W1_min_ratio(break if <1) 0.728178381728066
+W1_broken_cases 258
+W3_max_ratio(break if >1) 8173220235.594836
+W3_broken_cases 556
+W2_families_with_tJ_increasing(break if >0) 75
+W2_n_families 75
+F4_adversarial_min_R {'2': 2.204650079904352, '3': 1.8953015257721955, '4': 2.204767573325237}
+CHECK log-convexity PASS

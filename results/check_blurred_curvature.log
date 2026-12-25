@@ -1,0 +1,17 @@
+V_c, blur along e1, v 1e-06: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.7049 (<= 1); E phi1(0+u) - phi1(0) = 5.606e-07 > 0 -> false claim broken: True
+V_c, blur along e1, v 1e-03: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.7046 (<= 1); E phi1(0+u) - phi1(0) = 5.604e-04 > 0 -> false claim broken: True
+V_c, blur along e1, v 1e-01: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.6829 (<= 1); E phi1(0+u) - phi1(0) = 5.431e-02 > 0 -> false claim broken: True
+V_c, blur along e1, v 1e+00: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.4712 (<= 1); E phi1(0+u) - phi1(0) = 3.748e-01 > 0 -> false claim broken: True
+V_c, blur isotropic, v 1e-06: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.4176 (<= 1); E phi1(0+u) - phi1(0) = 6.643e-07 > 0 -> false claim broken: True
+V_c, blur isotropic, v 1e-03: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.4174 (<= 1); E phi1(0+u) - phi1(0) = 6.639e-04 > 0 -> false claim broken: True
+V_c, blur isotropic, v 1e-01: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.3979 (<= 1); E phi1(0+u) - phi1(0) = 6.328e-02 > 0 -> false claim broken: True
+V_c, blur isotropic, v 1e+00: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.2527 (<= 1); E phi1(0+u) - phi1(0) = 4.019e-01 > 0 -> false claim broken: True
+V_a, blur along e1, v 1e-06: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.5000 (<= 1); E phi1(0+u) - phi1(0) = 5.000e-07 > 0 -> false claim broken: True
+V_a, blur along e1, v 1e-03: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.4999 (<= 1); E phi1(0+u) - phi1(0) = 4.999e-04 > 0 -> false claim broken: True
+V_a, blur along e1, v 1e-01: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.4877 (<= 1); E phi1(0+u) - phi1(0) = 4.877e-02 > 0 -> false claim broken: True
+V_a, blur along e1, v 1e+00: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.3629 (<= 1); E phi1(0+u) - phi1(0) = 3.629e-01 > 0 -> false claim broken: True
+V_a, blur isotropic, v 1e-06: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.3333 (<= 1); E phi1(0+u) - phi1(0) = 6.667e-07 > 0 -> false claim broken: True
+V_a, blur isotropic, v 1e-03: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.3331 (<= 1); E phi1(0+u) - phi1(0) = 6.663e-04 > 0 -> false claim broken: True
+V_a, blur isotropic, v 1e-01: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.3133 (<= 1); E phi1(0+u) - phi1(0) = 6.266e-02 > 0 -> false claim broken: True
+V_a, blur isotropic, v 1e+00: max (E phi1 - phi1)/((M4/2)E|u|^2) = 0.1965 (<= 1); E phi1(0+u) - phi1(0) = 3.931e-01 > 0 -> false claim broken: True
+CHECK check_blurred_curvature PASS

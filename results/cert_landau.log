@@ -1,0 +1,9 @@
+[ok] Theorem C4: M_1 <= X/S_1(X) at X = 87/25: 4.0361851 <= 4.0362
+[ok] Theorem C7: psi(1) <= 3.0361851 <= 3.0362
+[ok] power check: the method cannot give M_1 <= 4.036 (best value on 3 <= X < 4: 4.03619)
+[ok] Theorem C4: mbar_j <= 2e (j+1)! for j <= 14 (mbar_1 = 4.036228, mbar_2 = 13.5932, mbar_3 = 57.165)
+[ok] Lemma E3: u_jl <= 4 * 2^n sqrt(n!) for n <= 14, s <= 1/5 (largest ratio u_jl/(2^n sqrt(n!)) = 1.0000)
+[ok] after Lemma E5: kbar_30 <= 2.0046667 <= 2.004667 and kbar_21 = kbar_12 <= 0.6673333 <= 0.667334
+[ok] after Lemma E5: R_4(1/10) <= 0.084721 <= 0.0883
+[ok] power check: R_4(1/10) <= 0.084 is rejected
+CERTIFICATE Landau levels and one-mode expansion PASS

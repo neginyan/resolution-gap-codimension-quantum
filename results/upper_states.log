@@ -1,0 +1,22 @@
+sigma 1e-20  lnln 3.8298  h 1.2326  lower 0.026933  upper 2.4354  ratio 90.425
+sigma 1e-35  lnln 4.3894  h 1.464  lower 0.020853  upper 1.8476  ratio 88.602
+sigma 1e-50  lnln 4.7461  h 1.6262  lower 0.017621  upper 1.5911  ratio 90.297
+sigma 1e-100  lnln 5.4392  h 1.971  lower 0.012608  upper 1.2465  ratio 98.865
+sigma 1e-203.864  lnln 6.1515  h 2.3643  lower 0.0088847  upper 1.0188  ratio 114.67
+sigma 1e-300  lnln 6.5378  h 2.5974  lower 0.008805  upper 0.92966  ratio 105.58
+sigma 1e-1000  lnln 7.7418  h 3.3837  lower 0.0085686  upper 0.73735  ratio 86.052
+sigma 1e-1e+06  lnln 14.65  h 9.077  lower 0.0074999  upper 0.39266  ratio 52.355
+sigma 1e-1e+20  lnln 46.886  h 39.787  lower 0.0051855  upper 0.17917  ratio 34.551
+sigma 1e-1e+40  lnln 92.937  h 85.072  lower 0.0039248  upper 0.1217  ratio 31.008
+sigma 1e-1e+80  lnln 185.04  h 176.44  lower 0.0028822  upper 0.084245  ratio 29.229
+coefficient: upper * sqrt(lnln(1/sigma)) / sqrt2, limit c_2^+ = 0.788675
+  lnln 50.0  coefficient 0.863002
+  lnln 185.041  coefficient 0.810072
+  lnln 400.0  coefficient 0.799236
+  lnln 921.868  coefficient 0.793614
+  lnln 3000.0  coefficient 0.790339
+  lnln 10000.0  coefficient 0.789237
+Gamma/(sigma J) < 1 for lnln(1/sigma) >= 6.23196
+Gamma/(sigma J) < 0.5 for lnln(1/sigma) >= 11.0984
+Gamma/(sigma J) < 0.1 for lnln(1/sigma) >= 133.803
+CHECK upper bounds (coefficient decreasing and above its limit; thresholds hold on the sampled smaller sigma) PASS

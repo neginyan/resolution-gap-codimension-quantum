@@ -1,0 +1,13 @@
+(a) closed form of Lemma F4(b): largest difference to the numerical blur 1.33e-15
+(a) wrong wave number: largest difference to the numerical blur 2.19e-02
+(a) sigma 0.100 h 1.0 s0 1.00: Gamma/(sigma J) = 2.7539  bound F5 4.4448  (holds: True)   without t3 0.7288 (broken: True)
+(a) sigma 0.050 h 1.5 s0 1.00: Gamma/(sigma J) = 2.8744  bound F5 3.6172  (holds: True)   without t3 0.4912 (broken: True)
+(a) sigma 0.020 h 2.0 s0 1.00: Gamma/(sigma J) = 2.6834  bound F5 2.9459  (holds: True)   without t3 0.3880 (broken: True)
+(a) sigma 0.020 h 1.0 s0 4.00: Gamma/(sigma J) = 2.2134  bound F5 2.5838  (holds: True)   without t3 0.6327 (broken: True)
+(a) sigma 0.010 h 2.3 s0 1.00: Gamma/(sigma J) = 2.3979  bound F5 2.5225  (holds: True)   without t3 0.3509 (broken: True)
+(a) sigma 0.020 h 2.0 s0 0.05: Gamma/(sigma J) = 4.7234  bound F5 6.6293  (holds: True)   without t3 0.6224 (broken: True)
+(b) V_b, sigma 1e-01: Gamma/(sigma J) = 1.93962   limit tr sqrt(2C) = 1.94863
+(b) V_b, sigma 1e-02: Gamma/(sigma J) = 1.95055   limit tr sqrt(2C) = 1.94863
+(b) V_b, sigma 1e-03: Gamma/(sigma J) = 1.94885   limit tr sqrt(2C) = 1.94863
+(b) V_b, sigma 1e-04: Gamma/(sigma J) = 1.94866   limit tr sqrt(2C) = 1.94863
+CHECK Appendix F PASS

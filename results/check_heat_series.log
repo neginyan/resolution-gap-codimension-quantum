@@ -1,0 +1,10 @@
+|2>                m1 = 0.0004 largest difference 2.8e-16 (series terms 6)
+|2>                m1 = 0.1    largest difference 1.5e-16 (series terms 21)
+|2>                m1 = 0.5    largest difference 2.4e-16 (series terms 70)
+0.7|3> + 0.3|0>    m1 = 0.0004 largest difference 1.7e-16 (series terms 6)
+0.7|3> + 0.3|0>    m1 = 0.1    largest difference 2.1e-16 (series terms 22)
+0.7|3> + 0.3|0>    m1 = 0.5    largest difference 1.7e-16 (series terms 75)
+coherence          m1 = 0.0004 largest difference 3.6e-16 (series terms 6)
+coherence          m1 = 0.1    largest difference 5.3e-16 (series terms 23)
+coherence          m1 = 0.5    largest difference 2.8e-16 (series terms 85)
+CHECK heat series PASS

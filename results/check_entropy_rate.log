@@ -1,0 +1,16 @@
+[ok] pure, cat, displaced: dS_W/dt +0.20176120, -N +0.20176253, difference 1.3e-06; closest wrong version (no phase) 6.9e-03
+[ok] pure, superposition of |0>,|1>,|2>,|4>: dS_W/dt -0.01878209, -N -0.01877909, difference 3.0e-06; closest wrong version (half potential part) 1.3e-02
+[ok] pure, three packets: dS_W/dt +0.02409149, -N +0.02409966, difference 8.2e-06; closest wrong version (half potential part) 3.2e-03
+[ok] pure, zero close to the maximum: dS_W/dt +0.09773085, -N +0.09773842, difference 7.6e-06; closest wrong version (half potential part) 1.2e-02
+[ok] zeros filled with weight 0.01: dS_W/dt -0.01766868, -N -0.01766901, difference 3.2e-07; closest wrong version (half potential part) 1.3e-02
+[ok] zeros filled with weight 0.0001: dS_W/dt -0.01877016, -N -0.01876939, difference 7.7e-07; closest wrong version (half potential part) 1.3e-02
+[ok] zeros filled with weight 1e-06: dS_W/dt -0.01878197, -N -0.01877902, difference 3.0e-06; closest wrong version (half potential part) 1.3e-02
+[ok] mixture of 24 components, weights 0.75^j: dS_W/dt -0.00956352, -N -0.00956455, difference 1.0e-06; closest wrong version (half potential part) 2.2e-03
+[ok] momentum tails p^-4 (not in D(p^2)): dS_W/dt -0.02431127, -N -0.02430625, difference 5.0e-06; closest wrong version (no phase) 3.0e-03
+[ok] position tails |psi|^2 ~ x^-4: dS_W/dt -0.01641729, -N -0.01641656, difference 7.3e-07; closest wrong version (half potential part) 2.1e-03
+[ok] one-sided quotients at a state with zeros: errors 1.0e-02 5.1e-03 2.6e-03 1.3e-03 6.4e-04 3.2e-04, ratios 1.979 1.991 2.001 2.006 2.013 (first order: 2)
+[ok] integrated form, 0 <= t <= 2: S_W(2) - S_W(0) = 0.1736589, -int N dt = 0.1736661, difference 7.2e-06; N(t) between -0.164 and 0.019
+[ok] two modes, entangled cat (pure): dS_W/dt +0.042612, -N +0.042460, difference 1.5e-04; closest wrong version (no phase) 7.1e-03
+[ok] two modes, entangled polynomial state (pure): dS_W/dt -0.052859, -N -0.052999, difference 1.4e-04; closest wrong version (half potential part) 1.8e-03
+[ok] two modes, mixture of the two: dS_W/dt +0.012314, -N +0.012314, difference 3.6e-07; closest wrong version (half potential part) 2.6e-03
+CHECK entropy rate PASS

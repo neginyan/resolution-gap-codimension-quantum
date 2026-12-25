@@ -1,0 +1,17 @@
+T <= 0.0123465959
+C_X (E(L-1)^2 <= C_X J^(2/3), 0 < J <= 1) -> 27.31
+C_zeta (M_1 - 1 <= C_zeta J^(2/3), 0 < J <= 1) -> 25.31
+C_mu (E|G|^2 <= C_mu J^(2/3), 0 < J <= 1) -> 28.31
+limit J -> 0 of the three constants (S(0)) -> 18.32
+C_X for J <= 1e-2 -> 21.92
+C_X for J <= 1e-4 -> 19.87
+C_X for J <= 1e-8 -> 18.64
+S_inequalities_on_grid_X=k/200 -> True
+series_vs_integral_max_abs_diff -> 5.739718509874451e-42
+[ok] S(1) <= 2731/100  (upper end 27.3079752)
+[ok] sup (S(t) - 2t^2) <= 2531/100  (upper end 25.3099747)
+[ok] S(1) + 1 <= 2831/100  (upper end 28.3079752)
+[ok] S(0) <= 1832/100  (upper end 18.316571)
+[ok] power check: S(0) <= 1830/100 is rejected  (upper end 18.316571)
+[ok] c_{>=3} <= 123466/10^7  (upper end 0.0123465959)
+CERTIFICATE bootstrap constants PASS
